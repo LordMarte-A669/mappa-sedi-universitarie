@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "generato": "2026-12-02",
+  "fonte": {
+    "testo": "© OpenStreetMap contributors (ODbL); tessere Protomaps basemap; glifi Noto Sans (OFL)",
+    "licenza": "LICENZA.md"
+  },
+  "citta": {
+    "bari": {
+      "bbox": [
+        16.83829,
+        41.01464,
+        16.91348,
+        41.13022
+      ],
+      "z": [
+        10,
+        15
+      ],
+      "tessere": "bari/{z}/{x}/{y}.pbf",
+      "n": 172,
+      "byte": 2766670,
+      "build": "20261202"
+    }
+  },
+  "glifi": "glifi/{fontstack}/{range}.pbf",
+  "sedi": {
+    "file": "sedi.9e5d2816.geojson",
+    "sha256": "9e5d281606f12dc488c97fec54e6ae9c0302c0674d38b49b5647ae88ea06bd64"
+  }
+}
